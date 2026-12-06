@@ -18,7 +18,7 @@ Haz clic sobre las imágenes para reproducir las sesiones completas directamente
 
 | Parte 1: Switching, VLANs, LACP, HSRP y Enrutamiento (2h) | Parte 2: WLC Wireless y Hardening Capa 2 (1h) |
 | :---: | :---: |
-| [![Ver Video Parte 1](topologia/diagrama-logico.png)](PEGA_AQUI_TU_ENLACE_ONEDRIVE_1) | [![Ver Video Parte 2](topologia/diagrama-logico.png)](PEGA_AQUI_TU_ENLACE_ONEDRIVE_2) |
+| [![Ver Video Parte 1](topologia/diagrama-logico.png)]([PEGA_AQUI_TU_ENLACE_ONEDRIVE_1](https://itlaedudo-my.sharepoint.com/:v:/g/personal/20260515_itla_edu_do/IQA2iExGpVZLSKbs_yWQbt9DAVH-5rnnjipDkGA_sqULvc0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kH3kAm)) | [![Ver Video Parte 2](topologia/diagrama-logico.png)]([PEGA_AQUI_TU_ENLACE_ONEDRIVE_2](https://itlaedudo-my.sharepoint.com/:v:/g/personal/20260515_itla_edu_do/IQCHfhwv7CuwTquePfL5HsMkAfj_r8PemgLyJWej6OHz5rw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=WaeG1I)) |
 
 ---
 
