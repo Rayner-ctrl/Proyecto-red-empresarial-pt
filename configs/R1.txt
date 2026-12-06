@@ -1,0 +1,42 @@
+R1
+
+enable
+conf t
+hostname R1
+no ip domain-lookup
+service password-encryption
+banner motd #Rayner Ramirez Nunez 20260515#
+interface gi0/0
+no shutdown
+description Interfaz que dara espacio a las Subinterfaces de las VLANS
+exit
+
+interface gi0/0.500
+encapsulation dot1q 500
+ip address 5.15.75.34 255.255.255.224
+description Sub-interfaz de la VLAN 500
+no shutdown
+standby version 2
+standby 500 ip 5.15.75.33
+ip helper-address 5.15.75.101
+exit
+interface gi0/0.300
+encapsulation dot1q 300
+ip address 5.15.64.2 255.255.248.0
+description Sub-interfaz de la VLAN 300
+no shutdown
+standby version 2
+standby 300 ip 5.15.64.1
+ip helper-address 5.15.75.101
+exit
+interface gi0/0.999
+encapsulation dot1q 999 native
+exit
+interface gi0/0/0
+ip address 5.15.75.102 255.255.255.252
+description Conexion hacia R3-DHCP
+no shutdown
+exit
+
+ip route 5.15.75.104 255.255.255.252 5.15.75.101
+ip route 0.0.0.0 0.0.0.0 5.15.75.101
